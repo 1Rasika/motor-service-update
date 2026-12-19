@@ -1,0 +1,10 @@
+{
+  "latest_version": "1.1.0",
+  "released_at": "2026-12-19",
+  "download_url": "https://github.com/1Rasika/motor-service-update/releases/download/v1.1.0/service_center_update_1.1.0.zip",
+  "sha256": "417703f39d3926be13930f97dd8a5442e6dcc6bf4aef60833fe32d268bed8841",
+  "changelog": [
+    "Added new feature",
+    "Fixed bug"
+  ]
+}
