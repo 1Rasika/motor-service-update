@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.1.0",
+  "latest_version": "1.1.2",
   "released_at": "2026-12-19",
-  "download_url": "https://github.com/1Rasika/motor-service-update/releases/download/v1.1.0/service_center_update_1.1.0.zip",
-  "sha256": "417703f39d3926be13930f97dd8a5442e6dcc6bf4aef60833fe32d268bed8841",
+  "download_url": "https://github.com/1Rasika/motor-service-update/releases/download/1.1.2/service_center_update_1.1.2.zip",
+  "sha256": "046ca439917460de0fc21f12013ea7e305bce84e2b99937a577d27a19f65b051",
   "changelog": [
-    "Added new feature",
-    "Fixed bug"
+    "Added Daily Google Drive Backup",
+    "Desktop window mode"
   ]
 }
